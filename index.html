@@ -1,269 +1,200 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="于公成，Java资深研发工程师，10年Java研发经验，专注Java后端、AI应用、WebGIS与大数据。">
+	<meta name="keywords" content="于公成,Java,Spring AI,WebGIS,个人网站,鲸于课堂,jingyuketang">
+	<meta name="author" content="于公成">
+	<title>于公成 | Java资深研发工程师</title>
 
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="keyword" content="com.kero99.ygc 于公成  kero99 于公成个人网站  com.kero99.top ygc" >
-<!-- 上述3个meta标签*必须*放在最前面，任何其他内容都*必须*跟随其后！ -->
-<title>于公成个人网站</title>
-<style type="text/css">
-@IMPORT url("css/style.css");
-
-</style>
-<link rel="stylesheet" href="css/bootstrap.css" type="text/css" />
- 
-<!-- Bootstrap css -->
-<link href="css/bootstrap.min.css" rel="stylesheet">
-<!-- Bootstrap core css -->
-<link
-	href="https://cdn.bootcss.com/bootstrap/3.3.7/css/bootstrap.min.css"
-	rel="stylesheet">
-<!-- ygc style -->
-<link rel="stylesheet" href="css/style.css" type="text/css"></link>
+	<!-- 本地依赖，避免 CDN 失效导致样式或轮播不可用 -->
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/font-awesome.css">
+	<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-	<header class="navbar navbar-inverse navbar-fixed-top  ">
+<body data-spy="scroll" data-target="#ygc-navbar" data-offset="80">
+	<header>
+		<nav class="navbar navbar-inverse navbar-fixed-top" aria-label="主导航">
+			<div class="container">
+				<div class="navbar-header">
+					<button type="button" class="navbar-toggle collapsed"
+						data-toggle="collapse" data-target="#ygc-navbar"
+						aria-expanded="false" aria-controls="ygc-navbar">
+						<span class="sr-only">切换导航</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+				</div>
 
-		<div class="navbar-header">
-			<button type="button" class="navbar-toggle collapsed"
-				data-toggle="collapse" data-target="#navbar">
-				<span class="sr-only">Toggle navigation</span> <span
-					class="icon-bar"></span> <span class="icon-bar"></span> <span
-					class="icon-bar"></span>
-			</button>
-			<a class="navbar-brand" href="#">MENU</a>
-
-			<div class="container ">
-				<div id="navbar" class="collapse navbar-collapse">
-					<ul class="nav navbar-nav">
-						<li class="active"><a href="#">主页</a>
-						</li>
-						<li><a href="#">个人简介</a>
-						</li>
-						<li><a href="#skill">个人技能</a>
-						</li>
-						<li><a href="#work">工作经验</a>
-						</li>
-						<li><a href="#project">项目展示</a>
-						</li>
+				<div id="ygc-navbar" class="collapse navbar-collapse">
+					<ul class="nav navbar-nav navbar-right">
+						<li class="active"><a href="#home">个人简介</a></li>
+						<li><a href="#skill">个人技能</a></li>
+						<li><a href="#work">工作经验</a></li>
+						<li><a href="#project">项目展示</a></li>
+						<li><a href="#contact">联系方式</a></li>
 					</ul>
 				</div>
 			</div>
-		</div>
-
-
-
+		</nav>
 	</header>
 
-	<section>
-		<!-- page1 -->
-		<div class="container-fluid">
-			<div class="row" style=" background-color: #00cbcc">
-
-				<div class=" col-xs-12 col-sm-12 col-md-12 col-lg-7  ">
-
-					<div>
-						<h2 class="page1Introduction  text-center">个人简介</h2>
-					</div>
-					<h3 class="page1 col-xs-12 col-sm-12 col-md-12 col-lg-12">于公成</h3>
-					<h4 class="page1 col-xs-12 col-sm-12 col-md-12 col-lg-12">Java资深研发工程师</h4>
-					<p class="page1 col-xs-12 col-sm-12 col-md-12 col-lg-12"
-						style="font-size:20px;font-family: 楷体">
-						于公成，男，1995年2月13日生于北京市门头沟区，毕业于吉林大学 计算机应用技术专业 本科
-						学士学位，曾先后就职于爱奇艺遍知教育公司学大教育集团，多年Java开发经验，常年从事教育、GIS、安全、项目管理等领域的软件项目研发，曾组织和参与爱奇艺知识平台、学大金榜、 句象读书、水土保持系统等大型传统互联网项目的研发，熟悉项目管理领域，持有PMP证书，追求专业和高效。</p>
-				</div>
-				<!-- 头像图片 -->
-				<div
-					class=" col-xs-12 col-sm-12 col-md-12 col-lg-4 col-md-offset-1 col-lg-offset-1 proPic pagePortrait  ">
-					<img style=" width: 300px" height="300px" src="images/1111.png"
-						alt="img" class="img-circle topmar ">
-				</div>
-
-			</div>
-		</div>
-	</section>
-	<!-- page2 -->
-
-	<section>
-		<div class="container-fluid ">
-			<div class="row " style=" background-color: #eee" id="skill">
-				<!-- 个人技能 -->
-				<div class=" col-xs-12 col-sm-12 col-md-12 col-lg-12">
-					<div>
-						<h2 class="page2skill  text-center">个人技能</h2>
-					</div>
-					<div>
-						<img class="col-xs-12 col-sm-12 col-md-12 col-lg-3"
-							style="margin:0px; padding:0px 20px 80px 20px; float: right;"
-							alt="img" src="images/pmp.png">
-
-					</div>
-					<div class="skillText1 col-xs-12 col-sm-12 col-md-12 col-lg-9">
-						<ol>
-							<li>熟悉面向对象思想，熟练掌握Java、JSP、Servlet等技术开发,拥有扎实的编程功底和良好的编码、写注释文档的习惯</li>
-							<li>熟悉Java EE体系结构</li>
-							<li>熟练使用Struts2、Spring、Hibernate、MyBatis、SpringMVC、SpringJDBC、SpringBoot、SpringCloud框架技术整合开发Web项目</li>
-							<li>熟练使用Oracle、MySQL、PL/SQL、达梦数据库、Geoserver、Hive、Spark开发和使用</li>
-							<li>熟练使用MyEclipse、Eclipse、Idea、WebStorm、Svn、Maven、Git、Jenkins等开发工具</li>
-							<li>熟练使用HTML、DIV+CSS、HTML5、CSS3、JSTL、EL、LAYUI等web技术</li>
-							<li>熟练使用AJAX、JavaScript、Jquery、Jquery EasyUi、BootStrap、React、Dva、Antd、NodeJS、Vue、Vuex、ElementUi、Es6、Redux、CesiumJS等脚本技术</li>
-							<li>熟悉Socket网络通讯、Http协议、Linux常用命令、多线程、Quartz定时任务、RabbitMQ消息异步处理、Redis分布式缓存、SpringCloud所有组件的搭建、ElasticSearch集群搭建</li>							
-							<li>熟悉Nginx+Tomcat+Redis负载均衡、天地图API、OpenLayers、XMind思维导图、PowerDesigner数据库设计、xFtp工具、xShell工具</li>
-							<li>熟悉互联网行业在线教育知识小程序、安卓、IOS、WEB端后台开发及相关业务知识</li>
-							<li>熟悉GIS行业水保、农险、林业、土壤等业务方面基础知识，ArcGIS ArcMap操作，Geotools矢量数据解析、Tif影像数据解析自动发布、坐标投影转换、Geoserver手动发布、Cesium 3D渲染引擎常用的空间测量、空间分析、图层切换地图开发</li>
-							
-						</ol>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- page3 -->
-	<section class="exprience" id="exprience"
-		style=" background-color: white">
-		<div class="container-fluid" id="work">
-			<div class="heading">
-				<h2 class="page2skill  text-center">工作经验</h2>
-
-			</div>
-			<div class="row workDetails ">
-				<div class="col-xs-12 col-sm-3 col-md-2 col-lg-2">
-					<div class="workYear " style="text-shadow: 5px 5px 5px #737373;">
-						北京爱奇艺遍知教育<br>
-					</div>
-				</div>
-				<div class="col-xs-12 col-sm-9 col-md-10 col-lg-8 rightArea">
-					<div class="arrowpart"></div>
-					<div class="exCon ">
-						<div>
-							<h4 style="padding-right:30px;float: left;">工作描述</h4>
-							<h5 style="padding:12px 0px 20px 0px;">综合管理中心</h5>
+	<main>
+		<!-- 个人简介 -->
+		<section class="hero" id="home">
+			<div class="container">
+				<div class="row hero-row">
+					<div class="col-xs-12 col-sm-12 col-md-7 col-lg-7 hero-copy">
+						<p class="page1Introduction">个人简介</p>
+						<div class="hero-body">
+							<h1 class="hero-name">于公成</h1>
+							<p class="hero-role">Java资深研发工程师</p>
+							<p class="hero-intro">
+								于公成，男，1995年2月13日生于北京门头沟，现居北京。天津师范大学与韩国世翰大学经营情报学（信息分析与决策研究方向）硕士（教育部留服认证），吉林大学计算机应用软件专业本科，拥有10年Java研发经验，具备Java后端、Web前端、Python/FastAPI、WebGIS与Hive大数据的全栈交付能力。先后服务于九号公司未岚大陆、爱奇艺遍知教育、学大教育集团及北京国遥新天地，深耕互联网教育、GIS、海外电商与项目管理等领域，参与爱奇艺知识平台、学大金榜、句象读书、Shopify海外官网及水土保持、地质灾害监测等项目。熟悉AI Agent与Spring AI生态，具备LLM接入、Prompt工程、RAG、向量数据库及MCP全链路集成经验；持有PMP认证，CSDN博客专家，追求专业、高效与持续交付。
+							</p>
+							<ul class="hero-chips" aria-label="核心亮点">
+								<li>10年 Java 研发经验</li>
+								<li>硕士 · 经营情报学</li>
+								<li>PMP 认证</li>
+								<li>CSDN 博客专家</li>
+							</ul>
 						</div>
-						<p>1.负责爱奇艺知识教育频道多端应用研发</p>
-						<p>2.负责与团队协同，形成整体垂直领域解决方案</p>
-						<p>3.负责产品需求分析业务梳理、高可用高伸缩代码实现</p>
-						<p>4.负责对大数据应用新领域的探索与研发</p>
+					</div>
+
+					<div class="col-xs-12 col-sm-12 col-md-5 col-lg-4 col-lg-offset-1 hero-portrait">
+						<img src="images/portrait.jpg" width="300" height="300"
+							alt="于公成本人照片" loading="eager" decoding="async">
 					</div>
 				</div>
 			</div>
-			 <div class="row workDetails ">
-				<div class="col-xs-12 col-sm-3 col-md-2 col-lg-2">
-					<div class="workYear " style="text-shadow: 5px 5px 5px #737373;">
-						学大教育集团<br>
-					</div>
+		</section>
+
+		<!-- 个人技能 -->
+		<section class="skills-section" id="skill">
+			<div class="container">
+				<h2 class="page2skill">个人技能</h2>
+
+				<div class="skills-text">
+					<ol>
+						<li><strong>Java后端：</strong>熟练掌握 Java、JSP、Servlet；熟悉 Spring Boot、Spring Cloud、Spring Cloud Alibaba、Spring MVC、MyBatis、Hibernate、Spring JDBC、Spring Data JPA、RuoYi、Spring AI；了解微服务与云原生相关技术</li>
+						<li><strong>AI/LLM与AI工具链：</strong>掌握 AI Agent 开发，熟悉 Spring AI 生态及 Spring AI Alibaba Graph；具备 LLM 模型接入、Prompt 提示词工程、基于 Tika 的文档解析与文本切割、RAG 检索增强、Redis 向量存储及 MCP Server/Client 全链路集成经验；熟练使用 Claude Code 辅助编码与重构</li>
+						<li><strong>Web前端：</strong>熟悉 HTML/CSS/HTML5/CSS3、JavaScript、jQuery、AJAX、JSTL/EL；熟悉 Vue/Vuex/Element UI、React/Dva/Ant Design/Redux、Node.js/ES6；熟悉 LayUI、EasyUI、Bootstrap</li>
+						<li><strong>Python开发：</strong>熟悉 Python 基础语法与 FastAPI 接口开发，熟悉 LangChain 模型接入、问答调用及 LangGraph 流程编排</li>
+						<li><strong>WebGIS与空间数据：</strong>熟悉 GeoServer 图层发布、GeoTools 矢量数据解析、TIF 影像解析与自动发布、坐标投影转换；熟悉 CesiumJS 三维空间测量、空间分析、图层切换；了解 ArcGIS ArcMap</li>
+						<li><strong>Hive大数据：</strong>熟悉 Hadoop/Hive 数据查询与 BI 报表开发；熟悉 Spark 数据处理流程，具备大数据平台实操经验</li>
+						<li><strong>数据库：</strong>熟悉 MySQL、Oracle、SQL Server、达梦数据库；熟悉 MongoDB 等 NoSQL；了解分库分表原理，具备相关架构下的业务开发经验</li>
+						<li><strong>缓存与中间件：</strong>熟悉 Redis 缓存及集群应用，具备 Redisson 分布式锁经验；熟悉 RabbitMQ、Kafka、RocketMQ 消息异步处理；熟悉 Quartz 定时任务、线程池</li>
+						<li><strong>开发工具与运维：</strong>熟悉 Idea、Eclipse、MyEclipse、WebStorm、PyCharm、Git/SVN、Maven、Jenkins、DevOps、Linux 常用命令、Xshell/Xftp、PowerDesigner、Xmind</li>
+						<li><strong>数据分析：</strong>熟悉 SPSS、AMOS 信度与效度分析、描述性统计、相关性分析、回归分析、中介效应分析、验证性因子分析及单样本 T 检验</li>
+						<li class="skill-award">
+							<strong>资质证书：</strong>PMP 项目管理专业人士认证（PMI） | CSDN 博客专家（2023.05 获平台认证）
+							<div class="cert-gallery">
+								<img class="cert-image" src="images/pmp.jpg" width="750" height="578"
+									alt="PMP 项目管理专业人士认证证书" loading="lazy" decoding="async">
+								<img class="cert-image" src="images/honors.jpg" width="640" height="457"
+									alt="CSDN 博客专家认证" loading="lazy" decoding="async">
+							</div>
+						</li>
+					</ol>
 				</div>
-				<div class="col-xs-12 col-sm-9 col-md-10 col-lg-8 rightArea">
-					<div class="arrowpart"></div>
-					<div class="exCon ">
-						<div>
-							<h4 style="padding-right:30px;float: left;">工作描述</h4>
-							<h5 style="padding:12px 0px 20px 0px;">综合管理中心</h5>
+			</div>
+		</section>
+
+		<!-- 工作经验 -->
+		<section class="experience-section" id="work">
+			<div class="container">
+				<h2 class="page2skill">工作经验</h2>
+
+				<div class="work-layout">
+					<div class="work-main">
+						<div class="work-timeline">
+					<article class="workDetails">
+						<div class="work-company">
+							<div class="workYear">北京爱奇艺<br>遍知教育</div>
 						</div>
-						<p>1.负责公司产品的后端开发和维护，保证产品的稳定性和高效性</p>
-						<p>2.参与产品需求分析和系统设计，能够独立完成模块的设计和开发</p>
-						<p>3.能够对系统进行优化，提高系统性能和稳定性</p>
-						<p>4.能够编写高质量的代码，保证代码的可读性和可维护性</p>
-					</div>
-				</div>
-			</div>
-			
-			 <div class="row workDetails ">
-				<div class="col-xs-12 col-sm-3 col-md-2 col-lg-2">
-					<div class="workYear " style="text-shadow: 5px 5px 5px #737373;">
-						北京国遥新天地信息技术有限公司<br>
-					</div>
-				</div>
-				<div class="col-xs-12 col-sm-9 col-md-10 col-lg-8 rightArea">
-					<div class="arrowpart"></div>
-					<div class="exCon ">
-						<div>
-							<h4 style="padding-right:30px;float: left;">工作描述</h4>
-							<h5 style="padding:12px 0px 20px 0px;">综合遥感事业部</h5>
+						<div class="work-track">
+							<span class="arrowpart" aria-hidden="true"></span>
+							<div class="exCon">
+								<div class="work-card-head">
+									<h3>工作描述</h3>
+									<h4>Java资深开发工程师
+										<span class="job-date">2021.11 — 2022.03</span>
+									</h4>
+								</div>
+								<p>1.负责销转相关产品需求的高可用、高伸缩代码实现及大数据相关功能开发</p>
+								<p>2.负责部分数据库设计相关文档编写</p>
+								<p>3.实现交易平台有赞分销权益开通，运营平台商品投放计划二期、内部员工权益列表、课程直播权益发放</p>
+								<p>4.负责数据分析平台广告投放链路 BI 报表等功能开发</p>
+							</div>
 						</div>
-						<p>1.负责需求调研数据收集分析</p>
-						<p>2.负责信息化系统技术选型框架搭建</p>
-						<p>3.负责系统开发程序设计与实现</p>
-						<p>4.负责系统开发技术规范文档的编写</p>
-					</div>
-				</div>
-			</div>
-			
-			 <div class="row workDetails ">
-				<div class="col-xs-12 col-sm-3 col-md-2 col-lg-2">
-					<div class="workYear " style="text-shadow: 5px 5px 5px #737373;">
-						中国科学院网络信息中心<br>
-					</div>
-				</div>
-				<div class="col-xs-12 col-sm-9 col-md-10 col-lg-8 rightArea">
-					<div class="arrowpart"></div>
-					<div class="exCon ">
-						<div>
-							<h4 style="padding-right:30px;float: left;">工作描述</h4>
-							<h5 style="padding:12px 0px 20px 0px;">安全部</h5>
+					</article>
+
+					<article class="workDetails">
+						<div class="work-company">
+							<div class="workYear">学大教育集团</div>
 						</div>
-						<p>1.负责系统开发程序设计与实现</p>
-						<p>2.负责查找、分析并解决系统开发过程中的各种问题</p>
-						<p>3.负责系统开发的性能优化</p>
-						<p>4.负责系统开发技术规范文档的编写</p>
-					</div>
-				</div>
-			</div>
-			<div class="row workDetails ">
-				<div class="col-xs-12 col-sm-3 col-md-2 col-lg-2">
-					<div class="workYear " style="text-shadow: 5px 5px 5px #737373;">
-						北京中测新图重点实验室<br>
-					</div>
-				</div>
-				<div class="col-xs-12 col-sm-9 col-md-10 col-lg-8 rightArea">
-					<div class="arrowpart"></div>
-					<div class="exCon ">
-						<div>
-							<h4 style="padding-right:30px;float: left;">工作描述</h4>
-							<h5 style="padding:12px 0px 20px 0px;">研发一部</h5>
+						<div class="work-track">
+							<span class="arrowpart" aria-hidden="true"></span>
+							<div class="exCon">
+								<div class="work-card-head">
+									<h3>工作描述</h3>
+									<h4>Java高级开发工程师
+										<span class="job-date">2021.06 — 2021.10</span>
+									</h4>
+								</div>
+								<p>1.负责小程序、安卓、iOS、Web 端相关服务接口及页面开发</p>
+								<p>2.负责部分数据库设计</p>
+								<p>3.实现轮播图、栏目、金刚区、直播课、课程课件、问题反馈、海报分享等功能模块</p>
+							</div>
 						</div>
-						<p>1.负责研发公司应用软件的模块设计、开发和交付，负责编码，单元测试</p>
-						<p>2.按照功能组件的详细设计，编写技术设计文档，参与新知识的学习和培训</p>
-						<p>3.主要从事后端GIS项目的web端，移动端，服务接口开发,支撑移动端、web前端的调用</p>
-						<p>4.产品的二次开发，BUG修改，部分参与Web前端开发工作, 数据库设计，以及完成上级交办的其他事宜</p>
-					</div>
-				</div>
-			</div>
-			<div class="row workDetails">
-				<div class="col-xs-12 col-sm-3 col-md-2 col-lg-2">
-					<div class="workYear " style="text-shadow: 5px 5px 5px #737373;">
-						北京城建勘测设计研究院<br>
-					</div>
-				</div>
-				<div class="col-xs-12 col-sm-9 col-md-10 col-lg-8 rightArea">
-					<div class="arrowpart"></div>
-					<div class="exCon">
-						<div>
-							<h4 style=" padding-right:30px;float: left;">工作描述</h4>
-							<h5 style="padding:12px 0px 20px 0px;">技术部</h5>
+					</article>
+
+					<article class="workDetails">
+						<div class="work-company">
+							<div class="workYear">北京国遥新天地</div>
 						</div>
-						<p>1.负责研发公司应用软件的模块设计、开发和交付，负责编码，单元测试。</p>
-						<p>2.按照功能组件的详细设计，编写技术设计文档，参与新知识的学习和培训</p>
-						<p>3.修复程序BUG，产品的二次开发，协助测试人员完成软件系统及模块的测试，完成上级交办的其他事宜</p>
+						<div class="work-track">
+							<span class="arrowpart" aria-hidden="true"></span>
+							<div class="exCon">
+								<div class="work-card-head">
+									<h3>工作描述</h3>
+									<h4>Java高级应用工程师
+										<span class="job-date">2018.08 — 2021.01</span>
+									</h4>
+								</div>
+								<p>1.负责需求调研、数据收集与分析</p>
+								<p>2.负责信息化系统技术选型与框架搭建</p>
+								<p>3.负责系统开发程序设计与实现</p>
+								<p>4.负责系统开发技术规范文档的编写</p>
+							</div>
+						</div>
+					</article>
+				</div>
+
+				<p class="career-path">
+					职级路径：Java高级工程师（2016.07—2018.08）→ Java资深研发工程师（2018.08—2022.03）
+				</p>
 					</div>
 				</div>
 			</div>
-		</div>
-	</section>
-	<!-- page4 -->
-	<section>
-		<div class="container-fluid">
-			<div class="row " style=" background-color: #474d5d" id="project">
-				<h1 class="page2skill  text-center">项目展示</h1>
+		</section>
+
+		<!-- 项目展示 -->
+		<section class="project-section" id="project">
+			<div class="project-heading">
+				<div class="container">
+					<h2 class="page2skill">项目展示</h2>
+				</div>
 			</div>
-			<div class="row ">
-				<div id="carousel-example-generic"
-					class=" carousel slide page3Project " data-ride="carousel"
-					style="height:50px; background-color: #474d5d ">
-					<ol class="carousel-indicators ">
-						<li data-target="#carousel-example-generic" data-slide-to="0"
-							class="active"></li>
+
+			<div class="project-carousel">
+				<div id="carousel-example-generic" class="carousel slide"
+					data-ride="carousel" data-interval="4500">
+					<ol class="carousel-indicators" aria-label="项目轮播指示器">
+						<li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
 						<li data-target="#carousel-example-generic" data-slide-to="1"></li>
 						<li data-target="#carousel-example-generic" data-slide-to="2"></li>
 						<li data-target="#carousel-example-generic" data-slide-to="3"></li>
@@ -273,100 +204,164 @@
 						<li data-target="#carousel-example-generic" data-slide-to="7"></li>
 						<li data-target="#carousel-example-generic" data-slide-to="8"></li>
 						<li data-target="#carousel-example-generic" data-slide-to="9"></li>
+						<li data-target="#carousel-example-generic" data-slide-to="10"></li>
+						<li data-target="#carousel-example-generic" data-slide-to="11"></li>
+						<li data-target="#carousel-example-generic" data-slide-to="12"></li>
+						<li data-target="#carousel-example-generic" data-slide-to="13"></li>
+						<li data-target="#carousel-example-generic" data-slide-to="14"></li>
 					</ol>
-					<div class="carousel-inner ">
-						<div class="item active  ">
-							<img src="images/project/zc1.png">
-						</div>
-						<div class="item ">
-							<img src="images/project/zc2.png">
-						</div>
-						<div class="item">
-							<img src="images/project/zc3.png">
+
+					<div class="carousel-inner" role="listbox">
+						<div class="item active">
+							<img src="images/project/webp/zc1.webp" alt="教育平台后台项目截图"
+								decoding="async">
 						</div>
 						<div class="item">
-							<img src="images/project/zc5.png">
+							<img src="images/project/webp/zc2.webp" alt="数据管理后台项目截图"
+								decoding="async">
 						</div>
 						<div class="item">
-							<img src="images/project/zc6.png">
+							<img src="images/project/webp/zc3.webp" alt="GIS 地图应用项目截图"
+								decoding="async">
 						</div>
 						<div class="item">
-							<img src="images/project/zc7.png">
+							<img src="images/project/webp/zc5.webp" alt="卫星影像地图项目截图"
+								decoding="async">
 						</div>
 						<div class="item">
-							<img src="images/project/zc8.png">
+							<img src="images/project/webp/zc6.webp" alt="系统配置界面项目截图"
+								decoding="async">
 						</div>
 						<div class="item">
-							<img src="images/project/zc9.png">
+							<img src="images/project/webp/zc7.webp" alt="数据可视化大屏项目截图"
+								decoding="async">
 						</div>
 						<div class="item">
-							<img src="images/project/zc10.png">
+							<img src="images/project/webp/zc8.webp" alt="数据可视化大屏图层项目截图"
+								decoding="async">
 						</div>
 						<div class="item">
-							<img src="images/project/zc11.png">
+							<img src="images/project/webp/zc9.webp" alt="业务数据列表项目截图"
+								decoding="async">
+						</div>
+						<div class="item">
+							<img src="images/project/webp/zc10.webp" alt="武汉市土壤环境信息数字化管理平台截图"
+								decoding="async">
+						</div>
+						<div class="item">
+							<img src="images/project/webp/zc11.webp" alt="课程运营管理后台项目截图"
+								decoding="async">
+						</div>
+						<div class="item">
+							<img src="images/project/webp/zc12.webp" alt="鲸于课堂 AI 实战学习平台截图"
+								decoding="async">
+						</div>
+						<div class="item">
+							<img src="images/project/webp/zc13.webp" alt="AI 资讯管理后台项目截图"
+								decoding="async">
+						</div>
+						<div class="item">
+							<img src="images/project/webp/zc14.webp" alt="智能抓取资讯审核界面截图"
+								decoding="async">
+						</div>
+						<div class="item">
+							<img src="images/project/webp/zc15.webp" alt="Segway 海外官网门店查询页面截图"
+								decoding="async">
+						</div>
+						<div class="item">
+							<img src="images/project/zc16.png" alt="zc16 项目展示"
+								loading="lazy" decoding="async">
 						</div>
 					</div>
-					<a class="left carousel-control  " href="#carousel-example-generic"
-						data-slide="prev"> <span
-						class="glyphicon glyphicon-chevron-left"></span> <span
-						class="sr-only">Previous</span> </a> <a
-						class="right carousel-control " href="#carousel-example-generic "
-						data-slide="next"> <span
-						class="glyphicon glyphicon-chevron-right"></span> <span
-						class="sr-only">Next</span> </a>
+
+					<a class="left carousel-control" href="#carousel-example-generic"
+						role="button" data-slide="prev" aria-label="上一张">
+						<span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+						<span class="sr-only">上一张</span>
+					</a>
+					<a class="right carousel-control" href="#carousel-example-generic"
+						role="button" data-slide="next" aria-label="下一张">
+						<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+						<span class="sr-only">下一张</span>
+					</a>
 				</div>
 			</div>
-		</div>
-		<section>
-			<div class="container-fluid">
-				<div class="row " style=" background-color: #ffffff ">
-					<div class=" col-xs-12 col-sm-12 col-md-12 col-lg-12  ">
-						<div>
-							<h2 style="text-align: center;">Get In Touch</h2>
-							<p style="text-align: center;">Please feel free if you would
-								like to have a chat.</p>
+		</section>
+
+		<!-- 联系方式 -->
+		<section class="contact-section" id="contact">
+			<div class="container">
+				<div class="row">
+					<div class="col-xs-12 col-sm-12 col-md-7">
+						<h2 class="contact-title">联系方式</h2>
+						<p class="contact-lead">欢迎技术交流与合作，期待您的联系。</p>
+
+						<ul class="contact-list">
+							<li>
+								<i class="fa fa-map-marker" aria-hidden="true"></i>
+								<span>中国 · 北京市门头沟区</span>
+							</li>
+							<li>
+								<i class="fa fa-mobile" aria-hidden="true"></i>
+								<span><a href="tel:+8613521695439">+86 13521695439</a></span>
+							</li>
+							<li>
+								<i class="fa fa-envelope-o" aria-hidden="true"></i>
+								<span><a href="mailto:877381442@qq.com">877381442@qq.com</a></span>
+							</li>
+							<li>
+								<i class="fa fa-link" aria-hidden="true"></i>
+								<span>
+									<a href="http://blog.csdn.net/qq_17025903" target="_blank" rel="noopener">
+										blog.csdn.net/qq_17025903
+									</a>
+								</span>
+							</li>
+						</ul>
+					</div>
+
+					<div class="col-xs-12 col-sm-12 col-md-4 col-md-offset-1">
+						<div class="website-card">
+							<span class="eyebrow">个人网站</span>
+							<h3>鲸于课堂</h3>
+							<p>全场景 AI 实战学习平台</p>
+							<a href="https://www.jingyuketang.cn" target="_blank" rel="noopener">
+								www.jingyuketang.cn
+								<i class="fa fa-external-link" aria-hidden="true"></i>
+							</a>
 						</div>
 					</div>
 				</div>
 			</div>
 		</section>
-	</section>
-	<section class="contactDetails">
-		<div class="container-fluid">
-			<div class="row" style=" background-color: #474d5d ">
-				<!--contact info start-->
-				<div class="col-xs-12 col-sm12 col-md-12 col-lg-4">
-					<h4 class="page1">联系方式</h4>
-					<p class="page1">
-						<i class="fa fa-map-marker fa-lg"></i>中国北京市门头沟区
-					</p>
-					<p class="page1">
-						<i class="fa fa-mobile fa-lg"></i> +86 13521695439
-					</p>
-					<p class="page1">
-						<i class="fa fa-envelope-o "></i> <a
-							href="mailto:877381442@qq.com">877381442@qq.com</a>
-					</p>
-					<p class="page1">
-						<i class="fa fa-link "></i> <a
-							href="http://blog.csdn.net/qq_17025903">http://blog.csdn.net/qq_17025903</a>
-					</p>
-				</div>
-				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-4">
-					<h4 style="text-align: center; ">个人微信公众号</h4>
-					<div style="text-align: center;">
-						<img src="images/ygcGZH1.jpg" style="{width: 80px;height: 80px}">
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- ygc js -->
-	<script src="https://cdn.bootcss.com/jquery/1.12.4/jquery.min.js"></script>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">© 2026 于公成 · All Rights Reserved.</div>
+	</footer>
+
+	<!-- 本地脚本，避免外部 CDN 失效导致轮播和移动端菜单不可用 -->
+	<script src="js/jquery-1.12.4.min.js"></script>
 	<script src="js/bootstrap.min.js"></script>
-	<script type="text/javascript" src="js/npm.js"></script>
-	<script type="text/javascript" src="js/jquery-1.8.3.js"></script>
-	<script type="text/javascript">
+	<script>
+		(function ($) {
+			'use strict';
+
+			$(function () {
+				// 用户偏好减少动态效果时，暂停轮播自动播放
+				if (window.matchMedia &&
+					window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+					$('#carousel-example-generic').carousel('pause');
+				}
+
+				// 移动端点击导航后自动收起菜单
+				$('#ygc-navbar a').on('click', function () {
+					if ($('.navbar-toggle').is(':visible')) {
+						$('#ygc-navbar').collapse('hide');
+					}
+				});
+			});
+		})(jQuery);
 	</script>
 </body>
 </html>
